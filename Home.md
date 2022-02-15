@@ -1,4 +1,4 @@
-Welcome to the dlr-project wiki!
+Welcome to the DLR Project wiki
 
 * [Design](https://github.com/Code-Institute-Community/dlr-project/wiki/Design)
 * [Development](https://github.com/Code-Institute-Community/dlr-project/wiki/Development)
