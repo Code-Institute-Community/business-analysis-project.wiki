@@ -14,7 +14,7 @@
     5. [What will it do?](#local-setup-what)
     6. [What will it not do?](#local-setup-what-not)
     7. [Where to continue?](#local-setup-continue)
-4. [Data Representation](#data-representation)
+4. [Data Representation](#data-representation) - TBA
 5. [Committing your changes](#committing-changes)
 6. [Creating a Pull Request (PR)](#pull-requests)
     - [Guide to Pull Requests](#pull-requests-guide)
@@ -127,93 +127,7 @@ If you experience any issues with the automated scripts, please raise a new issu
 
 <a name="data-representation"><h2>Data Representation</h2></a>
 
-Once the database migrations and superuser have been successfully completed, Django should migrate the existing `migrations.py` files from each app to configure the following schema:
-
-![Hackathon ERD](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/static/img/documentation/hackathon-ERD.png?raw=true "Hackathon ERD")
-
-**User `(django.contrib.auth)`**
-```
-id: <IntegerField> (PK)
-username: <CharField> (UNIQUE)
-email: <CharField>
-first_name: <CharField>
-last_name: <CharField>
-is_staff: <BooleanField>
-is_superuser: <BooleanField>
-```
-
-**Hackathon `(models.Model)`**
-```
-id: <IntegerField> (PK)
-created: <DateTimeField>
-updated: <DateTimeField>
-created_by: User (FK)
-display_name: <CharField>
-description: <TextField>
-start_date: <DateTimeField>
-end_date: <DateTimeField>
-awards: HackAwardCategory (FK)
-teams: HackTeam (FK)
-judges: User (FK)
-organizer: User (FK)
-```
-
-**HackTeam `(models.Model)`**
-```
-id: <IntegerField> (PK)
-created: <DateTimeField>
-updated: <DateTimeField>
-created_by: User (FK)
-display_name: <CharField>
-participants: User (FK)
-project: Project (FK)
-```
-
-**HackProject `(models.Model)`**
-```
-id: <IntegerField> (PK)
-created: <DateTimeField>
-updated: <DateTimeField>
-created_by: User (FK)
-display_name: <CharField>
-description: <TextField>
-githubLink: <CharField>
-collabLink: <CharField>
-submissionTime: <DateTimeField>
-scores: HackProjectScore (FK)
-mentor: User (FK)
-```
-
-**HackProjectScore `(models.Model)`**
-```
-id: <IntegerField> (PK)
-created: <DateTimeField>
-updated: <DateTimeField>
-created_by: User (FK)
-judge: User (FK)
-score: HackProjectScoreCategory (FK)
-```
-
-**HackProjectScoreCategory `(models.Model)`**
-```
-id: <IntegerField> (PK)
-created: <DateTimeField>
-updated: <DateTimeField>
-created_by: User (FK)
-category: <CharField>
-score: <IntegerField>
-```
-
-**HackAwardCategory `(models.Model)`**
-```
-id: <IntegerField> (PK)
-created: <DateTimeField>
-updated: <DateTimeField>
-created_by: User (FK)
-display_name: <CharField>
-description: <TextField>
-winningProject: HackProject (FK)
-```
+TBA
 
 <a name="committing-changes"><h2>Commiting your changes</h2></a>
 
@@ -226,7 +140,7 @@ winningProject: HackProject (FK)
 <a name="pull-requests"><h2>Creating a Pull Request (PR)</h2></a>
 - Finally, you will need to open a Pull Request on GitHub, detailing all required information:
   - From your forked repo, the PR should look something like this:
-    - *base repository*: **Code-Institute-Community/ci-hackathon-app**
+    - *base repository*: **Code-Institute-Community/business-analysis-project**
     - *base*: **master**
     - *head repository*: **your-own-account/forked repo**
     - *compare*: **your-own-branch**
@@ -235,10 +149,6 @@ winningProject: HackProject (FK)
 - If you make visual changes, please include tested screenshots.
 - If you make any existing code better, please let us know in your PR description.
 - If contributing to specific User Stories, please be sure to include the appropriate User Story ID.
-    - **#M01** (Miscellaneous User Story #01)
-    - **#P02** (Participant User Story #02)
-    - **#S03** (Staff User Story #03)
-    - **#A04** (Admin User Story #04)
 
 <a name="pull-requests-guide"><h3>Please use this guide when creating your PRs</h3></a>
 - User Story ID:
