@@ -37,8 +37,6 @@ Our current preference is to have contributors work directly in **Gitpod**, to a
 
 Working in Gitpod will give you access to a Cloud IDE with most of the environment already out of the box and will avoid you having to set up most of the environment locally.
 
-*If you choose to develop locally, you can see how to proceed [here](##Local-setup-with-automated-scripts)*
-
 <a name="env-setup"><h2>Environment setup</h2></a>
 
 For working in Gitpod, here's the series of steps to take in order to proceed with development:
