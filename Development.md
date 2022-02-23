@@ -27,7 +27,7 @@
 - [> _Read more information about Forking a Repository here_ <](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/fork-a-repo)
 - Once you have the repo forked, you can either clone your new repo locally, or work on it directly in Gitpod.
 - **NOTE**: don't click the Gitpod button on this repository, you will have errors pushing any changes.
-- [> _A demo of these steps can be found on this video from our Workshop call (15OCT2020)_ <](https://youtu.be/L3ZxAXTvqEU)
+- [> _A demo of these steps can be found on this video from our Hacktoberfest event_ <](https://youtu.be/L3ZxAXTvqEU)
 
 <a name="gitpod"><h2>Development in Gitpod</h2></a>
 
