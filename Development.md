@@ -2,11 +2,9 @@
 
 ## Table of contents
 
-1. [Forking the repo](#forking)
-    * [Working with a forked repo](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/static/documentation/forking.md) 
-2. [Development in Gitpod](#gitpod)
-2. [Environment setup](#env-setup)
-3. [Local setup](#local-setup) - you will still need to go through some of the steps in the environment setup
+1. [Development in Gitpod](#gitpod)
+1. [Environment setup](#env-setup)
+1. [Local setup](#local-setup) - you will still need to go through some of the steps in the environment setup
     1. [Required Software](#local-setup-software)
     2. [Setup with automated scripts](#local-setup-automated-scripts)
     3. [Mac / Linux](#local-setup-mac-linux)
@@ -14,9 +12,9 @@
     5. [What will it do?](#local-setup-what)
     6. [What will it not do?](#local-setup-what-not)
     7. [Where to continue?](#local-setup-continue)
-4. [Data Representation](#data-representation) - TBA
-5. [Committing your changes](#committing-changes)
-6. [Creating a Pull Request (PR)](#pull-requests)
+1. [Data Representation](#data-representation) - TBA
+1. [Committing your changes](#committing-changes)
+1. [Creating a Pull Request (PR)](#pull-requests)
     - [Guide to Pull Requests](#pull-requests-guide)
 
 <a name="forking"><h2>Forking the repo - `IMPORTANT!`</h2></a>
