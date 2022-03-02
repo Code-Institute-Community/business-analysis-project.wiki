@@ -21,6 +21,7 @@
 * [ ]  #U08: As User, I would like to see some basic charts about the split of businesses into categories
 * [ ]  #U09: As User, I would like to see some basic charts about the split of businesses into locations
 * [ ]  #U10: As User, I would like to see some basic charts about the split of businesses into NACE codes
+* [ ]  #U11: As User, I would like to register my business in the database
 
 
 ## Admin
@@ -34,6 +35,7 @@
 * [ ]  #A07: As Admin, I would like to be able to create user accounts
 * [ ]  #A08: As Admin, I would like to be able to create API tokens for existing users
 * [ ]  #A09: As Admin, I would like to be able to invalidate API tokens for existing users
+* [ ]  #A10: As Admin, I would like to see pending new registrations and accept them into the database
 
 
 ## Api User
