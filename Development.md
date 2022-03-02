@@ -17,16 +17,6 @@
 1. [Creating a Pull Request (PR)](#pull-requests)
     - [Guide to Pull Requests](#pull-requests-guide)
 
-<a name="forking"><h2>Forking the repo - `IMPORTANT!`</h2></a>
-
-- First, you'll need to **FORK** this repository onto your own GitHub account.
-- Read our guide on [working with a forked repo](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/static/documentation/forking.md)
-- You can find the button to Fork in the top-right corner of this page.
-- [> _Read more information about Forking a Repository here_ <](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/fork-a-repo)
-- Once you have the repo forked, you can either clone your new repo locally, or work on it directly in Gitpod.
-- **NOTE**: don't click the Gitpod button on this repository, you will have errors pushing any changes.
-- [> _A demo of these steps can be found on this video from our Hacktoberfest event_ <](https://youtu.be/L3ZxAXTvqEU)
-
 <a name="gitpod"><h2>Development in Gitpod</h2></a>
 
 Please ensure development is done within a *virtual environment*, whether locally or on Gitpod.
