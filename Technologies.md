@@ -13,4 +13,5 @@
 
 - ![Python](https://img.shields.io/static/v1?label=Python&message=3.6.8&color=4584b6&logo=python&logoColor=ffffff)
     - [Python 3.6.8](https://www.python.org/) - Used as the back-end programming language.
+- ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) - used as database
 - TBC
