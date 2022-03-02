@@ -1,8 +1,7 @@
-# User Stories
-
-## Legend:
+## Legend
 
 [ ] not yet implemented
+
 [x] successfully implemented
 
 * U = User
