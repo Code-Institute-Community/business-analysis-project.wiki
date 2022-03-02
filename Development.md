@@ -31,32 +31,18 @@ For working in Gitpod, here's the series of steps to take in order to proceed wi
 
 1. Create a `.env` file with the specified variables.
     - `touch .env`
-    - View our example [.env_sample](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/.env_sample) file for reference.
-2. Install all requirements from the [requirements.txt](https://github.com/Code-Institute-Community/ci-hackathon-app/blob/master/requirements.txt) file:
+    - View our example [.env_sample](https://github.com/Code-Institute-Community/business-analysis-project/blob/master/.env_sample) file for reference.
+2. Install all requirements from the [requirements.txt](https://github.com/Code-Institute-Community/business-analysis-project/blob/master/requirements.txt) file:
     - `pip3 install -r requirements.txt`
 3. Make sure to checkout into an appropriate **branch**. Never develop onto the **master** branch.
     - `git branch -a` (*view existing branches*)
     - `git checkout -b new_branch_name` (*create new branch*)
     - `git checkout branch_name` (*go to an existing branch*)
-4. Ensure that you have both **origin** and **upstream** remotes on your forked project.
+4. Ensure that you have the **origin** remote on your project.
     - `git remote -v` (*view the remotes*)
-5. Pull any updates from the **master** upstream branch, onto your current branch:
-    - `git pull upstream master`
-6. Launch the Django project:
-    - `python3 manage.py runserver`
-7. The Django server should be running (either locally, or on Gitpod).
-8. When you run the Django server for the first time, it should create a new *SQLite3* database file: **db.sqlite3**
-9. Next, you will need to make migrations to create the database schema:
-    - `CTRL+C` (*stop the app*)
-    - `python3 manage.py makemigrations`
-    - `python3 manage.py migrate`
-10. Seed default data such as a standard adminuser and some additional development data:
-    - `scripts/seed.sh`
-11. In order to access the Django *Admin Panel*, you must generate a superuser:
-    - `python3 manage.py createsuperuser`
-    - (assign your own admin *username*, *email*, and *secure password*)
-12. Launch the Django project once again:
-    - `python3 manage.py runserver`
+5. Pull any updates from the **master** branch, onto your current branch:
+    - `git pull origin master`
+6. Launch the project - TBC
 
 <a name="local-setup"><h2>Local setup</h2></a>
 
