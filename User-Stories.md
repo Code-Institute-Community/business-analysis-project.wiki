@@ -47,7 +47,7 @@
 * [ ]  #S01: Implement basic user authentication
 * Require email verification
 * [ ] # S02: Style main authentication templates (login, registration, forgot password, password reset, password reset done)
-* [ ]  #S02: Implement celery / beat / queue to process tasks
-* [ ]  #S02: Implement task to retrieve company information from the companies’ websites
-* [ ]  #S03: Implement algorithm to analyse company information and derive categories from the information
-* [ ] #S04: Create algorithm/model/task to categorise existing and new business into these categories
+* [ ]  #S03: Implement celery / beat / queue to process tasks
+* [ ]  #S04: Implement task to retrieve company information from the companies’ websites
+* [ ]  #S05: Implement algorithm to analyse company information and derive categories from the information
+* [ ] #S06: Create algorithm/model/task to categorise existing and new business into these categories
