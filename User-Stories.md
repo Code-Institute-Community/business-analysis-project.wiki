@@ -1,8 +1,7 @@
 ## Legend
 
-[ ] not yet implemented
-
-[x] successfully implemented
+* [ ] not yet implemented
+* [x] successfully implemented
 
 * U = User
 * A = Admin
