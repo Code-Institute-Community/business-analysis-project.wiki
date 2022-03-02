@@ -13,9 +13,4 @@
 
 - ![Python](https://img.shields.io/static/v1?label=Python&message=3.6.8&color=4584b6&logo=python&logoColor=ffffff)
     - [Python 3.6.8](https://www.python.org/) - Used as the back-end programming language.
-- ![Django](https://img.shields.io/static/v1?label=Django&message=3.1.1&color=092E20&logo=django)
-    - [Django 3.1.1](https://docs.djangoproject.com/en/3.1/) - Used as the Python web framework.
-- ![django-allauth](https://img.shields.io/static/v1?label=django-allauth&message=0.42.0&color=092E20)
-    - [django-allauth](https://django-allauth.readthedocs.io/en/latest/installation.html) - Used for user authentication with Django.
-- ![django-crispy-forms](https://img.shields.io/static/v1?label=django-crispy-forms&message=1.9.2&color=092E20)
-    - [django-crispy-forms](https://django-crispy-forms.readthedocs.io/en/latest/) - Used for simple Bootstrap forms with Django.
+- TBC
