@@ -44,9 +44,9 @@
 
 ## System
 
-* [ ]  #S01: Implement basic authentication with django-allauth
+* [ ]  #S01: Implement basic user authentication
 * Require email verification
-* [ ] # S02: Style main django-allauth templates (login, registration, forgot password, password reset, password reset done)
+* [ ] # S02: Style main authentication templates (login, registration, forgot password, password reset, password reset done)
 * [ ]  #S02: Implement celery / beat / queue to process tasks
 * [ ]  #S02: Implement task to retrieve company information from the companies’ websites
 * [ ]  #S03: Implement algorithm to analyse company information and derive categories from the information
