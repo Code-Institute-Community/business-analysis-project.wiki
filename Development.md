@@ -5,14 +5,6 @@
 1. [Development in Gitpod](#gitpod)
 1. [Environment setup](#env-setup)
 1. [Local setup](#local-setup) - you will still need to go through some of the steps in the environment setup
-    1. [Required Software](#local-setup-software)
-    2. [Setup with automated scripts](#local-setup-automated-scripts)
-    3. [Mac / Linux](#local-setup-mac-linux)
-    4. [Windows](#local-setup-windows)
-    5. [What will it do?](#local-setup-what)
-    6. [What will it not do?](#local-setup-what-not)
-    7. [Where to continue?](#local-setup-continue)
-1. [Data Representation](#data-representation) - TBA
 1. [Committing your changes](#committing-changes)
 1. [Creating a Pull Request (PR)](#pull-requests)
     - [Guide to Pull Requests](#pull-requests-guide)
@@ -55,49 +47,9 @@ In order to run this project locally on your own system, you will need the follo
 - [GIT](https://www.atlassian.com/git/tutorials/install-git) for cloning and version control.
 - [Microsoft Visual Studio Code](https://code.visualstudio.com) (*or any suitable IDE*).
 
-<a name="local-setup-automated-scripts"><h3>Setup with automated scripts</h3></a>
+<a name="setup-steps"><h2>Setup Steps</h2></a>
 
-To simplify the following setup steps, the community has created automated setup scripts for Linux/Mac and Windows.
-Here is how you can execute them:
-
-<a name="local-setup-mac-linux"><h3>Mac / Linux</h3></a>
-1. Open Terminal
-2. Give execute permissions to file
-```
-chmod +x setup.sh
-```
-3. Run the setup file
-```
-./setup.sh
-```
-
-<a name="local-setup-windows"><h3>Windows</h3></a>
-
-**Requirements for Windows**
-- Python installed and **added to path**
-
-**Setup**
-1. Open Powershell from the Windows menu (or right-click on the folder
-2. Navigate to the folder
-1. Run the file
-```
-setup.bat
-``` 
-
-<a name="local-setup-what"><h3>What will this do?</h3></a>
-- Setup a virtual environment using pipenv
-- Copy and modify the `.env` (You still need to edit it and add your own `SECRET_KEY`)
-
-<a name="local-setup-what-not"><h3>What will it not do?</h3></a>
-- Create any branches for you
-- Setup any databases or run any migration commands.
-
-<a name="local-setup-continue"><h3>Where to continue?</h3></a>
-- Continue from step 3 in [Environment setup](#env-setup)
-
-This will help with Issue:  https://github.com/Code-Institute-Community/ci-hackathon-app/issues/70 and speed up development when using local IDE like VSCode.
-
-If you experience any issues with the automated scripts, please raise a new issue [here](https://github.com/Code-Institute-Community/ci-hackathon-app/issues)
+TBA
 
 <a name="data-representation"><h2>Data Representation</h2></a>
 
