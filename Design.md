@@ -1,8 +1,8 @@
 # Framework
 
-- [Bootstrap 4.5.x](https://getbootstrap.com/)
+- [Bootstrap 5.x](https://getbootstrap.com/)
 
-For this application, we are using **Bootstrap version 4.5** to align with our current Django lessons on the Full-Stack Frameworks module.
+For this application, we are using **Bootstrap version 5** to align with our current Django lessons on the Full-Stack Frameworks module.
 
 This will also allow us to utilize **django-crispy-forms** for cleaner forms.
 
